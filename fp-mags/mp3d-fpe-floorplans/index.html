@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MP3D-FPE 평면도 검토 · FP-MAGS</title>
+<style>
+:root{font-family:system-ui,sans-serif;background:#f4f7f6;color:#1d2b34}body{margin:0}
+header{background:#173630;color:white;padding:1.7rem max(1rem,calc((100% - 56rem)/2))}
+h1{margin:0;font-size:clamp(1.5rem,4vw,2rem)}main{max-width:56rem;margin:1.8rem auto;padding:0 1rem 2rem}
+p{line-height:1.65}a{color:#075648}table{width:100%;border-collapse:collapse;text-align:left;background:#fff}
+th,td{padding:.65rem;border-bottom:1px solid #d5dfdd}h2{font-size:1.25rem;margin-top:1.5rem}
+code{overflow-wrap:anywhere}footer{font-size:.85rem;color:#41565d}
+</style>
+<header><h1>MP3D-FPE 평면도 검토</h1></header>
+<main>
+<h2>장면 범위와 결과</h2>
+<table><thead><tr><th scope="col">항목</th><th scope="col">집계</th></tr></thead>
+<tbody><tr><td>장면 / 버전</td><td>44 / 63</td></tr>
+<tr><td>열림 처리한 개구부 주석</td><td>2,475</td></tr>
+<tr><td>양쪽 바닥 지지가 확인된 주석</td><td>1,567</td></tr>
+<tr><td>별도 폭 검토가 필요한 주석</td><td>47</td></tr></tbody></table>
+<p>MP3D-FPE의 카메라 경로를 Matterport3D 방 바닥 주석에 정합하고, 문과 개구부로 기록된 곳에 열림 상태를 적용했습니다. 개구부 집계에는 버전별 중복이 포함됩니다. 실제 통과폭은 별도 검토 대상입니다.</p>
+<h2>전체 도면 열람</h2>
+<p><a href="http://127.0.0.1:8846/?dataset=mp3d">작업실 MP3D-FPE 뷰어</a></p>
+<p>권한이 있는 워크스테이션에서 63개 도면을 열 수 있습니다. 다른 PC라면 기존 SSH 연결에 <code>-L 8846:127.0.0.1:8846</code>을 추가합니다.</p>
+<footer><p>출처 · <a href="https://huggingface.co/datasets/EnriqueSolarte/mp3d_fpe">MP3D-FPE</a> · <a href="https://niessner.github.io/Matterport/">Matterport3D</a> · <a href="https://kaldir.vc.in.tum.de/matterport/MP_TOS.pdf">Matterport3D 데이터 이용 약관</a></p></footer>
+</main>
+</html>
